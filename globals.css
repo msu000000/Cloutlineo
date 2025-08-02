@@ -1,0 +1,21 @@
+body {
+  background: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.search-bar {
+  padding: 10px;
+  width: 70%;
+  margin-right: 10px;
+}
+
+.btn {
+  background: #00c853;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+}
